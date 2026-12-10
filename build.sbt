@@ -8,7 +8,7 @@ lazy val catsEffectVersion = "3.5.2"
 
 lazy val scalatestVersion = "3.2.20"
 
-lazy val awsSdkVersion = "2.60.0"
+lazy val awsSdkVersion = "2.60.3"
 
 lazy val scalacheckVersion = "1.20.0"
 
