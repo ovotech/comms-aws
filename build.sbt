@@ -20,7 +20,7 @@ lazy val log4jVersion = "2.26.1"
 
 lazy val http4sVersion = "0.23.39"
 
-lazy val http4sBlazeClientVersion = "0.23.18"
+lazy val http4sBlazeClientVersion = "0.23.19"
 
 lazy val scalaXmlVersion = "2.5.0"
 
